@@ -1,0 +1,92 @@
+# =====================================================================
+#  网站基本信息（首屏照片上的名字、职位、单位、邮箱和链接都在这里改）
+#  改的时候只改冒号后面的内容，冒号后面要留一个空格
+# =====================================================================
+
+# Basic Information
+title: Hang Zhao
+position: Ph.D. Candidate, Terrestrial Ecology
+affiliation: University of Bern, Switzerland
+affiliation_link: https://www.unibe.ch/
+# 邮箱只显示为一个图标：鼠标移上去会显示地址，点击后直接发邮件
+email: hang.zhao@unibe.ch
+
+# 首屏简介右侧的 Interests 列表，一行一个
+interests:
+  - Resistance and recovery
+  - Above- and belowground interactions
+  - Functional traits and strategies
+  - Community assembly and biodiversity
+
+# Search Engine Optimization (SEO)
+# 搜索引擎看到的关键词和一句话介绍
+keywords: plant ecology, climate extremes, heatwave, drought, functional traits, community assembly, University of Bern
+description: Personal academic homepage of Hang Zhao, Ph.D. candidate in terrestrial ecology at the University of Bern, Switzerland.
+# 上线后改成你的网址，例如 https://yourname.github.io/
+canonical: https://USERNAME.github.io/
+
+# Links（头像下方的图标，顺序：邮箱、Google Scholar、ResearchGate、LinkedIn、X、小红书）
+# 不需要的链接，整行删掉或在行首加 # 即可，对应图标会自动消失
+google_scholar: "https://scholar.google.com/citations?user=8iHzs-4AAAAJ&hl=en"
+researchgate: "https://www.researchgate.net/profile/Hang-Zhao-76"
+linkedin: "https://www.linkedin.com/in/hang-zhao-88b998380/"
+twitter: "https://x.com/HangZhao1999"
+xiaohongshu: "https://www.xiaohongshu.com/user/profile/5d3a2bb20000000010028baa"
+# orcid: https://orcid.org/
+# github_link: https://github.com/
+
+# CV（顶部导航栏的 CV 按钮）
+# 现在还没有 PDF，点 CV 会打开一个"即将更新"的页面。
+# PDF 准备好以后：命名为 curriculum_vitae.pdf 放进 assets/files/，再把下面一行最前面的 # 删掉
+# cv_link: assets/files/curriculum_vitae.pdf
+
+# Images
+# 头像：把你的照片放进 assets/img/ 文件夹，再把下面的文件名改成你的照片名
+avatar: ./assets/img/avatar.jpg
+# 头像右下角的小徽章（一个 emoji），不想要就在行首加 #
+avatar_badge: "🌱"
+# 首屏背景照片：横版照片，宽度 2000 像素左右，放进 assets/img/ 后改文件名
+hero_image: ./assets/img/hero.jpg
+# 照片上加一层暗色，让文字更清楚：0 是不加，0.6 是很暗；换了照片可以调这个数
+hero_dim: 0.42
+# 照片的哪一部分对准画面中心："50% 50%" 是正中；第二个数变小，画面往上移
+hero_position: "50% 40%"
+favicon: ./assets/img/favicon.png
+favicon_dark: ./assets/img/favicon-dark.png
+
+# 配色：dark（默认深色）、light（默认浅色）或 auto（跟随访客设备）
+# 访客都可以用右上角的按钮切换
+theme_default: dark
+
+# My Research 板块的图片和图片下方的小字说明（文字内容在 _includes/research.md）
+research_image: ./assets/img/hasli.jpg
+# 小字每行写一项，前面加 "- "；整行用英文双引号包起来（行里有冒号时必须加）
+research_caption:
+  - "Hasli Outdoor Mesocosm Experiment (HOME)"
+  - "Principal investigator: Prof. Madhav P. Thakur"
+
+# Blog：文章放在 _posts 文件夹里
+permalink: /blog/:title/
+timezone: Europe/Zurich
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      root: ../../
+
+# Footnote: "Powered by Jekyll and Minimal Light theme."
+enable_footnote: true
+
+# Google Analytics ID (optional)
+# google_analytics: G-XXXXXXXXXX
+
+# The following files will be removed from the generated website.
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - LICENSE-minimal-light.txt
+  - vendor
+  - .bundle

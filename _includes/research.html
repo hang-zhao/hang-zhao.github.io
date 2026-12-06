@@ -1,0 +1,15 @@
+      <section class="block block-wide" id="research">
+        <h2 class="block-title">My Research</h2>
+        <div class="research-layout">
+          {% if site.research_image %}
+          <figure class="research-figure">
+            <img src="{{ site.research_image }}" alt="{{ site.research_caption | join: ' – ' | default: 'Research photo' }}" loading="lazy">
+            {% if site.research_caption %}<figcaption>{{ site.research_caption | join: '<br>' }}</figcaption>{% endif %}
+          </figure>
+          {% endif %}
+          <div class="research-text">
+            {% capture research_text %}{% include research.md %}{% endcapture %}
+            {{ research_text | markdownify }}
+          </div>
+        </div>
+      </section>

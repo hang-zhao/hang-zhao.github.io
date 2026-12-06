@@ -1,0 +1,51 @@
+    <section class="hero" id="about">
+      <div class="hero-bg" style="background-image: url('{{ site.hero_image }}'); background-position: {{ site.hero_position | default: '50% 50%' }}; --hero-dim: {{ site.hero_dim | default: 0.22 }};" aria-hidden="true"></div>
+
+      <div class="hero-inner">
+        <div class="hero-id">
+          <div class="avatar-wrap">
+            <img class="avatar" src="{{ site.avatar }}" alt="{{ site.title }}">
+            {% if site.avatar_badge %}<span class="avatar-badge" aria-hidden="true">{{ site.avatar_badge }}</span>{% endif %}
+          </div>
+          <h1 class="hero-name">{{ site.title }}</h1>
+          {% if site.position %}<p class="hero-role">{{ site.position }}</p>{% endif %}
+          {% if site.affiliation %}
+          <p class="hero-aff">{% if site.affiliation_link %}<a href="{{ site.affiliation_link }}" target="_blank" rel="noopener">{{ site.affiliation }}</a>{% else %}{{ site.affiliation }}{% endif %}</p>
+          {% endif %}
+{% include social.html %}
+        </div>
+
+        <div class="hero-bio">
+          {% capture about_text %}{% include about.md %}{% endcapture %}
+          {{ about_text | markdownify }}
+
+          <div class="hero-lists">
+            {% if site.interests %}
+            <div>
+              <h2 class="hero-sub">Interests</h2>
+              <ul class="interests">
+                {% for item in site.interests %}<li>{{ item }}</li>{% endfor %}
+              </ul>
+            </div>
+            {% endif %}
+
+            {% if site.data.education %}
+            <div id="education">
+              <h2 class="hero-sub">Education</h2>
+              <ul class="hero-edu">
+                {% for edu in site.data.education %}
+                <li>
+                  {% if edu.logo %}<span class="edu-logo"><img src="{{ edu.logo }}" alt="{{ edu.school }} logo" loading="lazy"></span>{% else %}<i class="fa-solid fa-graduation-cap edu-icon" aria-hidden="true"></i>{% endif %}
+                  <div>
+                    <span class="edu-school">{% if edu.link %}<a href="{{ edu.link }}" target="_blank" rel="noopener">{{ edu.school }}</a>{% else %}{{ edu.school }}{% endif %}</span>
+                    <span class="edu-degree">{{ edu.degree }}{% if edu.period %} · {{ edu.period }}{% endif %}</span>
+                  </div>
+                </li>
+                {% endfor %}
+              </ul>
+            </div>
+            {% endif %}
+          </div>
+        </div>
+      </div>
+    </section>

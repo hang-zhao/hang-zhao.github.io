@@ -1,0 +1,31 @@
+      <section class="block" id="publications">
+        <h2 class="block-title">Publications</h2>
+        <ol class="pub-list">
+          {% for link in site.data.publications.main %}
+          <li class="pub-item">
+            <div class="pub-cover">
+              {% if link.cover %}
+              <img src="{{ link.cover }}" class="cover" alt="Journal cover" loading="lazy">
+              {% else %}
+              <div class="cover cover-blank"><i class="fa-solid fa-book-open" aria-hidden="true"></i></div>
+              {% endif %}
+            </div>
+            <div class="pub-text">
+              {% assign title_url = link.pdf | default: link.doi %}
+              <h3 class="pub-title">{% if title_url %}<a href="{{ title_url }}" target="_blank" rel="noopener"><span>{{ link.title }}</span></a>{% else %}<span>{{ link.title }}</span>{% endif %}</h3>
+              <div class="pub-authors">{{ link.authors }}</div>
+              <div class="pub-venue">{{ link.conference }}</div>
+              <div class="pub-links">
+                {% if link.pdf %}<a href="{{ link.pdf }}" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf" aria-hidden="true"></i>PDF</a>{% endif %}
+                {% if link.doi %}<a href="{{ link.doi }}" target="_blank" rel="noopener"><i class="fa-solid fa-link" aria-hidden="true"></i>DOI</a>{% endif %}
+                {% if link.data %}<a href="{{ link.data }}" target="_blank" rel="noopener"><i class="fa-solid fa-database" aria-hidden="true"></i>Data</a>{% endif %}
+                {% if link.code %}<a href="{{ link.code }}" target="_blank" rel="noopener"><i class="fa-solid fa-code" aria-hidden="true"></i>Code</a>{% endif %}
+                {% if link.page %}<a href="{{ link.page }}" target="_blank" rel="noopener"><i class="fa-solid fa-globe" aria-hidden="true"></i>Page</a>{% endif %}
+                {% if link.bibtex %}<a href="{{ link.bibtex }}" target="_blank" rel="noopener"><i class="fa-solid fa-quote-right" aria-hidden="true"></i>Cite</a>{% endif %}
+                {% if link.notes %}<span class="pub-note">{{ link.notes }}</span>{% endif %}
+              </div>
+            </div>
+          </li>
+          {% endfor %}
+        </ol>
+      </section>

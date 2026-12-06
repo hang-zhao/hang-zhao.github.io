@@ -1,0 +1,19 @@
+---
+layout: homepage
+root: ./
+---
+{% comment %}
+  首页正文由下面几个板块组成，这里一般不用改：
+  - 简介（首屏照片上的文字）：_includes/about.md
+  - 教育经历（显示在首屏 Interests 右边）：_data/education.yml
+  - My Research：文字在 _includes/research.md，图片和图注在 _config.yml
+  - 论文：_data/publications.yml
+  - 新闻：_data/news.yml
+  想调整板块顺序，上下移动下面的 include 行即可。
+{% endcomment %}
+
+{% include research.html %}
+
+{% include publications.html %}
+
+{% include news.html %}

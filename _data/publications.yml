@@ -1,0 +1,67 @@
+# =====================================================================
+#  论文列表：每篇论文是一段，以 "  - title:" 开头，按年份从新到旧排。
+#  加新论文：复制一整段，粘贴到 main: 下面最上方，再改内容。
+#  不需要的项目（比如没有 pdf），整行删掉即可，对应按钮会自动消失。
+#
+#  title:            论文标题，整个标题用英文双引号括起来；
+#                    物种拉丁名用 <em>...</em> 设成斜体
+#  authors:          作者，自己的名字用 <strong>Hang Zhao</strong> 加粗
+#  conference:       期刊全称、卷期页码和年份，期刊名用 <em>...</em> 设成斜体
+#  doi:              DOI 链接，写成 https://doi.org/...
+#  pdf / data / code / page / bibtex: 其他按钮的链接
+#                    （点标题会打开 PDF；没有 PDF 时打开 DOI）
+#  cover:            期刊封面图片，放在 assets/img/ 里（竖版，约 3:4），例如
+#                    cover: ./assets/img/cover-gcb-comms.jpg
+#                    没有这一行，左侧就显示一个带书本图标的空白方框
+#  notes:            按钮右侧的橙色小字，例如 Cover article；不需要就删掉
+# =====================================================================
+
+main:
+
+  - title: "Convergent post-drought recovery of biomass and functional traits under constant and periodic warming in slow- and fast-growing plants"
+    authors: "Nicolò Tartini, Ludovico Formenti, Yu Sun, Lauriane Bégué, Caroline Daniel, Itzel Lopez-Montoya, Gerardo Martínez-De León, Nicholas O. E. Ofiti, <strong>Hang Zhao</strong>, Madhav P. Thakur"
+    conference: "<em>Global Change Biology Communications</em> 1(2): e70030, 2026."
+    doi: "https://doi.org/10.1002/gcb4.70030"
+    cover: ./assets/img/cover-gcb-comms-1-2.jpg
+
+  - title: "Not only heteromorphic leaves but also heteromorphic twigs determine the growth adaptation strategy of <em>Populus euphratica</em> Oliv."
+    authors: "Yujie Xue, Benmo Li, Shuai Shao, <strong>Hang Zhao</strong>, Shuai Nie, Zhijun Li, Jingwen Li"
+    conference: "<em>Forests</em> 16(7): 1131, 2025."
+    doi: "https://doi.org/10.3390/f16071131"
+    cover: ./assets/img/cover-forests-16-7.jpg
+
+  - title: "Floristic characteristics of seed plant species in valley forests of the Irtysh River basin in Xinjiang"
+    authors: "Mengjun Qu, Xun Lei, <strong>Hang Zhao</strong>, Weilin Zhu, Shuai Shao, Yujie Xue, Jianming Wang, Jingwen Li, Ce Shang"
+    conference: "<em>Plant Science Journal</em> 43(1): 41–51, 2025. (in Chinese)"
+    doi: "https://doi.org/10.11913/PSJ.2095-0837.24023"
+    cover: ./assets/img/cover-plant-sci-j.jpg
+
+  - title: "Temperature and soil attributes drive the regional variation in leaf anatomical traits of <em>Populus euphratica</em>"
+    authors: "Shuai Shao, Guanjun Li, Jianming Wang, Yin Wang, Mengjun Qu, <strong>Hang Zhao</strong>, Weilin Zhu, Jingwen Li"
+    conference: "<em>Global Ecology and Conservation</em> 54: e03107, 2024."
+    doi: "https://doi.org/10.1016/j.gecco.2024.e03107"
+    cover: ./assets/img/cover-gecco.jpg
+
+  - title: "Inter- and intraspecific stomatal morphological traits vary in response to topographic habitat changes"
+    authors: "<strong>Hang Zhao</strong>, Weilin Zhu, Mengjun Qu, Jianming Wang, Shuai Shao, Xun Lei, Jingwen Li"
+    conference: "<em>Journal of Vegetation Science</em> 35(3): e13266, 2024."
+    doi: "https://doi.org/10.1111/jvs.13266"
+    cover: ./assets/img/cover-jvs-2024.jpg
+
+  - title: "Coordination and trade-off of leaf functional traits in <em>Populus euphratica</em> and their response to tree age and soil factors"
+    authors: "Xuge Zou, Yin Wang, Jianming Wang, Mengjun Qu, Weilin Zhu, <strong>Hang Zhao</strong>, Jianhua Si, Jingwen Li"
+    conference: "<em>Journal of Beijing Forestry University</em> 46(5): 82–92, 2024. (in Chinese)"
+    doi: "https://doi.org/10.12171/j.1000-1522.20220522"
+    cover: ./assets/img/cover-jbfu-46-5.jpg
+
+  - title: "Variation and drivers of soil fungal and functional groups among different forest types in warm temperate secondary forests"
+    authors: "<strong>Hang Zhao</strong>, Fanbing Zhang, Yin Wang, Jianming Wang, Jingwen Li, Zhixiang Zhang"
+    conference: "<em>Global Ecology and Conservation</em> 45: e02523, 2023."
+    doi: "https://doi.org/10.1016/j.gecco.2023.e02523"
+    cover: ./assets/img/cover-gecco.jpg
+
+  - title: "Influence of geographic distance and environmental factors on beta diversity of plants in the Alxa gobi region in northern China"
+    authors: "Mengjun Qu, Nueryila·Ababaike, Xuge Zou, <strong>Hang Zhao</strong>, Weilin Zhu, Jianming Wang, Jingwen Li"
+    conference: "<em>Biodiversity Science</em> 30(11): 22029, 2022. (in Chinese)"
+    doi: "https://doi.org/10.17520/biods.2022029"
+    cover: ./assets/img/cover-biodiv-sci.jpg

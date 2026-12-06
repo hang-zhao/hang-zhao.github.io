@@ -1,0 +1,26 @@
+# =====================================================================
+#  教育经历（显示在首屏简介下方、Interests 的右边）
+#  从最近的写起（博士 → 硕士 → 本科），每段以 "- school:" 开头。
+#
+#  school:  学校名称，显示在第一行
+#  degree:  学位和专业，和就读时间一起显示在第二行
+#  period:  就读时间，例如 2021 – 2024，在读写 2024 – Present
+#  logo:    学校 logo 图片，放进 assets/img/ 后填文件名（正方形、透明背景最好看）
+#  link:    学校网址（可选，不需要就删掉这一行）
+# =====================================================================
+
+- school: University of Bern
+  degree: Ph.D. in Ecology
+  period: 2024 – Present
+  logo: ./assets/img/logo-unibe.png
+  link: https://www.unibe.ch/
+
+- school: Beijing Forestry University
+  degree: M.Sc. in Ecology
+  period: 2021 – 2024
+  logo: ./assets/img/logo-bjfu.png
+
+- school: Fujian Agriculture and Forestry University
+  degree: B.Sc. in Ecology
+  period: 2017 – 2021
+  logo: ./assets/img/logo-fafu.png

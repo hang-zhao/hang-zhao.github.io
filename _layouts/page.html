@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: "en-US" }}">
+  <head>
+{% include head.html %}
+  </head>
+  <body>
+{% include topnav.html %}
+    <main class="page-main">
+      <h1 class="page-title">{{ page.title }}</h1>
+      {{ content }}
+    </main>
+{% include footer.html %}
+  </body>
+</html>

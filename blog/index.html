@@ -1,0 +1,24 @@
+---
+layout: page
+title: Blog
+root: ../
+---
+
+<p class="page-intro">Notes on plants, fieldwork and ideas.</p>
+
+{% if site.posts.size == 0 %}
+<div class="empty-note">
+  <i class="fa-solid fa-seedling" aria-hidden="true"></i>
+  <p>No posts yet. New posts will be shared here soon.</p>
+</div>
+{% else %}
+<ul class="post-list">
+{% for post in site.posts %}
+  <li>
+    <span class="post-date">{{ post.date | date: "%Y-%m-%d" }}</span>
+    <a class="post-title" href="{{ page.root }}{{ post.url | remove_first: "/" }}index.html"><span>{{ post.title }}</span></a>
+    <p class="post-excerpt">{{ post.excerpt | strip_html | truncate: 180 }}</p>
+  </li>
+{% endfor %}
+</ul>
+{% endif %}

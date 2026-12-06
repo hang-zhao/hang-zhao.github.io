@@ -1,0 +1,15 @@
+# =====================================================================
+#  新闻：最新的写在最上面，每条以 "- date:" 开头。
+#  date: 显示在上方的小字日期，例如 December 2026
+#  text: 新闻内容；链接写成 [显示的文字](网址)，加粗写成 **文字**
+#  整段用英文双引号括起来，避免内容里的冒号出错
+# =====================================================================
+
+- date: "November 2026"
+  text: "My publications passed 50 citations on [Google Scholar](https://scholar.google.com/citations?user=8iHzs-4AAAAJ&hl=en)."
+
+- date: "October 2026"
+  text: "Completed the outdoor experiment of my PhD at the [Hasli Outdoor Mesocosm Experiment (HOME)](#research)."
+
+- date: "September 2026"
+  text: "Attended the IEE Symposium at the University of Bern and presented a poster."
